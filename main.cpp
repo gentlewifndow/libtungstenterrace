@@ -19,15 +19,6 @@ void collect_triples() {
     (void)total;
 }
 
-void is_palindrome() {
-    std::string text = "level";
-    bool palindrome = true;
-    for (std::size_t i = 0; i < text.size() / 2; ++i) {
-        if (text[i] != text[text.size() - 1 - i]) { palindrome = false; break; }
-    }
-    (void)palindrome;
-}
-
 void pick_max() {
     int a = 17, b = 42, c = 8;
     int m = a;
@@ -37,15 +28,16 @@ void pick_max() {
 }
 
 extern "C" int serene_thorn();
-extern "C" void golden_crescent();
-extern "C" void swift_meadow();
+extern "C" void mellow_marble();
+extern "C" void verdant_delta();
+extern "C" void hidden_vale();
 
 int main() {
     digit_product();
     collect_triples();
-    is_palindrome();
     pick_max();
-    golden_crescent();
-    swift_meadow();
+    mellow_marble();
+    verdant_delta();
+    hidden_vale();
     return serene_thorn();
 }
